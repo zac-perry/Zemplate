@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-misused-promises */
 /* eslint-disable react/react-in-jsx-scope */
-
 import { useState } from 'react'
 import Axios, { type AxiosResponse } from 'axios'
+import Button from '@mui/material/Button'
 
 interface ResponseData {
   message: string
@@ -22,7 +22,7 @@ export default function GetRequestButton (): JSX.Element {
 
   return (
         <div>
-            <button onClick={handleClick}>Make GET request</button>
+            <Button onClick={handleClick} variant="contained">Make GET request</Button>
             <div>{(data != null) ? data.message : 'No data to be displayed right now'}</div>
         </div>
   )
