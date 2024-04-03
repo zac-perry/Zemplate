@@ -1,6 +1,5 @@
-# Default Makefile at the moment. Will add in testing, etc. at a later point
-# Right now, when running make, this will fmt, lint, vet, build, and then run the program
-# If you want to clean, run make clean. Or if you just want to do one command, run make $command
+# Default makefile for rn
+# Not really sure what to do with this since I have docker working
 .DEFAULT_GOAL := run
 
 fmt: 
