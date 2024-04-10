@@ -3,16 +3,20 @@ package server
 import (
 	"net/http"
 
-	"github.com/gorilla/mux"
 	"github.com/rs/cors"
+
+	// import routes
+	"github.com/ZacPerry-dev/Zemplate/backend/internal/routes"
 )
 
 func NewServer(
 // add dependencies here
 ) http.Handler {
 
-	mux := mux.NewRouter()
+	mux := http.NewServeMux()
+
 	// add routes here
+	routes.AddRoutes(mux)
 
 	var handler http.Handler = mux
 

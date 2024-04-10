@@ -1,11 +1,15 @@
 package routes
 
-import "net/http"
+import (
+	"net/http"
 
-func addRoutes(
+	"github.com/ZacPerry-dev/Zemplate/backend/internal/handlers"
+)
+
+func AddRoutes(
 	mux *http.ServeMux,
 	// add dependencies here
 ) {
-	// mux.HandleFunc("/hello", http.HandlerFunc(handlers.HelloHandler))
 	// add routes here
+	mux.Handle("/hello", handlers.HandleHelloHandler("poggers"))
 }
