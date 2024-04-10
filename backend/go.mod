@@ -1,4 +1,4 @@
-module github.com/ZacPerry-dev/Zemplate
+module github.com/ZacPerry-dev/Zemplate/backend
 
 go 1.20
 
