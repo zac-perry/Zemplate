@@ -12,4 +12,5 @@ func AddRoutes(
 ) {
 	// add routes here
 	mux.Handle("/hello", handlers.HandleHelloHandler("poggers"))
+	mux.Handle("/health", handlers.HandleHealthHandler())
 }
